@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Evaluacion de Estudiantes</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Sistema de Clasificacion de Notas</h1>
+    <hr>
+
+    <!-- Mostrar Notas -->
+    <div class="alert alert-info">
+        <h5>Notas de los estudiantes:</h5>
+        <p id="mostrar_notas" class="mb-0"></p>
+    </div>
+
+    <!-- TARJETAS DE RESULTADOS -->
+    <div class="row g-3 mt-3">
+
+        <div class="col-md-4">
+            <div class="card text-white bg-success text-center p-3">
+                <div class="card-body">
+                    <h5 class="card-title">Aprobados</h5>
+                    <h2 id="total_aprobados" class="display-4">0</h2>
+                    <p class="mb-0">Notas de 7 a 10</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-warning text-center p-3">
+                <div class="card-body">
+                    <h5 class="card-title">Supletorio</h5>
+                    <h2 id="total_supletorio" class="display-4">0</h2>
+                    <p class="mb-0">Notas de 5 a 6</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card text-white bg-danger text-center p-3">
+                <div class="card-body">
+                    <h5 class="card-title">Reprobados</h5>
+                    <h2 id="total_reprobados" class="display-4">0</h2>
+                    <p class="mb-0">Notas de 0 a 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROMEDIO Y ETADO -->
+    <div class="row g-3 mt-4">
+
+        <div class="col-md-6">
+            <div class="card border-primary text-center p-3">
+                <div class="card-body">
+                    <h5 class="card-title">Promedio del Curso</h5>
+                    <h2 id="promedio_curso" class="display-4 text-primary">0.00</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-danger text-center p-3" id="card_estado">
+                <div class="card-body">
+                    <h5 class="card-title">Estado del Curso</h5>
+                    <h2 id="estado_curso" class="display-6 text-danger">-</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTON -->
+    <div class="d-grid gap-2 mt-4">
+        <button class="btn btn-primary btn-lg" id="btn_calcular">Calcular Clasificacion</button>
+    </div>
+</div>
+
+<script src="./public/js/notas.js"></script>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
